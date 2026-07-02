@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/bg_main"
+    app:backgroundTint="@null">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/title"
+        android:text="Women's Safety Companion💖"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#6394F6"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Subtitle -->
+    <TextView
+        android:text="Stay Safe • Stay Connected"
+        android:textSize="14sp"
+        android:textColor="#B3CAF8"
+        android:layout_below="@id/title"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="6dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- SOS Button -->
+    <Button
+        android:id="@+id/btnSOS"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:text="SOS"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/sos_bg"
+        app:backgroundTint="@null"
+        android:elevation="12dp"
+        android:layout_centerInParent="true"/>
+
+    <!-- Fake Call Button -->
+    <Button
+        android:id="@+id/btnFakeCall"
+        android:layout_width="260dp"
+        android:layout_height="60dp"
+        android:text="📞 Fake Call"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/input_bg"
+        app:backgroundTint="@null"
+        android:elevation="6dp"
+        android:layout_below="@id/btnSOS"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"/>
+
+    <!-- Contacts Button -->
+    <Button
+        android:id="@+id/btnContacts"
+        android:layout_width="260dp"
+        android:layout_height="60dp"
+        android:text="👥 Emergency Contacts"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/input_bg"
+        android:startColor="#000000"
+        android:endColor="#FF0000"
+        app:backgroundTint="@null"
+        android:elevation="6dp"
+        android:layout_below="@id/btnFakeCall"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="15dp"/>
+
+    <Button
+        android:id="@+id/btnSiren"
+        android:text="🚨Fake Siren"
+        android:textColor="#FFFFFF"
+        android:layout_width="260dp"
+        android:layout_height="60dp"
+        android:textSize="16sp"
+        android:layout_below="@id/btnContacts"
+        app:backgroundTint="@null"
+        android:background="@drawable/input_bg"
+        android:layout_marginTop="15dp"
+        android:layout_centerHorizontal="true"/>
+
+</RelativeLayout>
